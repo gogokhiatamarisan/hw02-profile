@@ -1,0 +1,10 @@
+const name = "Tamari";
+const city = "Tbilisi";
+let age = 22;
+let hobby = "Coding";
+const isStudent = true;
+hobby = "drawing";
+console.log(`My name is ${name} and I live in ${city}.`);
+console.log(typeof age);
+console.log(typeof isStudent);
+console.log(typeof name);
